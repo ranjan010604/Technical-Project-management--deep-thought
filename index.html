@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Project Management - Deep Thought</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+    <!-- Journey Board Sidebar -->
+    <aside class="journey-sidebar" id="journeySidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-title">Journey Board</span>
+            <button class="sidebar-close" id="sidebarClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="sidebar-content">
+            <div class="journey-tree" id="journeyTree">
+                <!-- Journey tree will be populated dynamically -->
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+        <!-- Top Header -->
+        <header class="top-header">
+            <div class="header-left">
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div style="color: black; font-size: x-large;">DEEP <span style="color: #4338ca;font-weight: bold;">THOUGHT</span></div>
+                </div>
+            </div>
+            
+            <div class="header-center">
+               
+            </div>
+            
+            <div class="header-right">
+                <div class="nav-icons">
+                    <button class="nav-icon" title="Home">
+                        <i class="fas fa-home"></i>
+                    </button>
+                    <button class="nav-icon" title="Close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <button class="nav-icon" title="Profile">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="nav-icon" title="Settings">
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <button class="nav-icon" title="More">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </button>
+                </div>
+                <button class="submit-btn" id="submitBtn">Submit task</button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <div class="step-indicator">
+                    <span class="step-number" id="stepNumber">1</span>
+                </div>
+                <div class="page-description">
+                    <div class="description-content" id="pageDescription">
+                        <!-- Page description will be loaded from JSON -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="assets-container" id="assetsContainer">
+                <!-- Asset cards will be dynamically generated here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Overlay for mobile sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Loading indicator -->
+    <div class="loading-indicator" id="loadingIndicator">
+        <div class="loading-spinner"></div>
+        <span>Loading content...</span>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-image">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="footer-logo-text">
+                            <span class="deep">DEEP </span><span class="think">THOUGHT</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Transforming ideas into progress with our innovative project management solutions.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="footer-links-column">
+                </div>
+
+                <!-- Resources Column -->
+                <div class="footer-links-column">
+                </div>
+
+                <!-- Contact & Newsletter Column -->
+                <div class="footer-newsletter">
+                    <h3 class="footer-heading">Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest updates and resources.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                    
+                    <h3 class="footer-heading">Contact Info</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 10 KM, Haridwar, Gurukul Kangri university</p>
+                        <p><i class="fas fa-phone"></i> +91 8809515169</p>
+                        <p><i class="fas fa-envelope"></i> ranjankrtm@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="copyright">© 2025 Deep Thought. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+</html>
